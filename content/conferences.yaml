@@ -1,4 +1,11 @@
 conferences:
+  - title: "Title to be announced"
+    authors: ["Ferrer, C."]
+    event: "GAME 2027 – Generative AI Modelling for Extreme Events"
+    location: "Lugano, Switzerland"
+    date: "June 16-18, 2027"
+    year: 2027
+    role: "speaker"
   - title: "Amortized Inference for Infinite Mixture Models"
     authors: ["Ferrer, C.", "Gutiérrez, L.", "De Carvalho, M.", "Huser, R."]
     event: "VIII Latin American Meeting on Bayesian Statistics & XVIII Brazilian Meeting of Bayesian Statistics"
