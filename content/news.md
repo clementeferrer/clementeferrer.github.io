@@ -1,5 +1,9 @@
 ---
 items:
+  - date: "2026-12-13"
+    title: "Invited Talk at GAME 2027"
+    description: "I was invited to give a talk at GAME 2027 – Generative AI Modelling for Extreme Events, which will take place at the Università della Svizzera italiana in Lugano on June 16–18, 2027. We are excited to present again at this workshop, after taking part in its first edition in 2025!"
+    tag: "conference"
   - date: "2026-11-16"
     title: "Distinguished Lecturer 2026 at USM"
     description: "I have been recognized as \"Maestro Destacado\" (Distinguished Lecturer) 2026 by Universidad Técnica Federico Santa María (USM), based on student evaluations from my 2025 courses. Teaching mathematics has been a privilege, and knowing that my work left a positive impact on my students is the best reward I could ask for. Thank you to the students and the Departamento de Matemática USM!"
