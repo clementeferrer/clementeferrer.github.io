@@ -10,8 +10,8 @@ links:
     url: "https://www.linkedin.com/in/clemente-ferrer/"
     icon: "Linkedin"
   - name: "Google Scholar"
-    url: "https://scholar.google.com/citations?user=PLACEHOLDER" # TODO: add real user ID
-    icon: "GraduationCap"
+    url: "https://scholar.google.com/citations?user=v2ZKiEYAAAAJ&hl=en"
+    icon: "GoogleScholar"
 
 flagcounter:
   url: "https://s01.flagcounter.com/more/VBvK/"
