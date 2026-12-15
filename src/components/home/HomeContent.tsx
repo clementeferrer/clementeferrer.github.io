@@ -7,8 +7,9 @@ import dynamic from "next/dynamic";
 import { Canvas } from "@react-three/fiber";
 import { useReducedMotion } from "framer-motion";
 import { useTheme } from "next-themes";
-import { Download, Mail, Github, Linkedin, GraduationCap, Newspaper, Lightbulb } from "lucide-react";
+import { Download, Mail, Github, Linkedin, Newspaper, Lightbulb } from "lucide-react";
 import ResearchInterests from "@/components/profile/ResearchInterests";
+import GoogleScholarIcon from "@/components/ui/GoogleScholarIcon";
 import { formatMonthYear } from "@/lib/utils";
 import { renderMarkdownLinks } from "@/lib/renderMarkdownLinks";
 import type { Profile, Social, NewsItem } from "@/lib/types";
@@ -21,7 +22,7 @@ const DensitySurface = dynamic(
 const iconMap: Record<string, React.ComponentType<{ className?: string }>> = {
   Github,
   Linkedin,
-  GraduationCap,
+  GoogleScholar: GoogleScholarIcon,
 };
 
 interface HomeContentProps {
@@ -117,16 +118,7 @@ export default function HomeContent({ profile, social, news }: HomeContentProps)
               <div className="flex gap-2 ml-1">
                 {social.links.map((link) => {
                   const Icon = iconMap[link.icon];
-                  const disabled = link.icon === "GraduationCap";
-                  return disabled ? (
-                    <span
-                      key={link.name}
-                      className="flex h-9 w-9 items-center justify-center rounded-full border border-border bg-surface opacity-80 cursor-default"
-                      aria-label={link.name}
-                    >
-                      {Icon && <Icon className="h-4 w-4" />}
-                    </span>
-                  ) : (
+                  return (
                     <a
                       key={link.name}
                       href={link.url}
