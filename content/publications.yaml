@@ -1,4 +1,10 @@
 publications:
+  - title: "Modeling First-Year Engineering Student Performance During the Pandemic"
+    authors: ["Vallejos, R.", "Ferrer, C.", "Vásquez, A.", "Díaz, R.", "Marín, T."]
+    journal: "The New England Journal of Statistics in Data Science"
+    year: 2026
+    status: "published"
+    doi: "https://doi.org/10.51387/26-NEJSDS112"
   - title: "A Kolmogorov\u2013Arnold Neural Model for Cascading Extremes"
     authors: ["De Carvalho, M.", "Ferrer, C.", "Vallejos, R."]
     journal: "Extremes"
@@ -26,11 +32,6 @@ publications:
     journal: "Biometrical Journal"
     year: 2025
     status: "submitted"
-  - title: "Modeling First-Year Engineering Student Performance During the Pandemic"
-    authors: ["Vallejos, R.", "Ferrer, C.", "Vásquez, A.", "Díaz, R.", "Marín, T."]
-    journal: "The New England Journal of Statistics in Data Science"
-    year: 2025
-    status: "accepted"
   - title: "Generative Cascades of Multivariate Extremes"
     authors: ["De Carvalho, M.", "Ferrer, C.", "Vallejos, R.", "Sabanis, S.", "Ma, T."]
     year: 0
